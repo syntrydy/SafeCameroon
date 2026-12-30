@@ -1,6 +1,6 @@
 # Implementation notes
 
-Detailed reference moved from the README on 30 December 2026. The text below is unchanged. It was written as features landed, so some passages describe an earlier state. The code is the authority.
+Detailed reference moved from the README on 30 December 2026. The text below is unchanged, except that the hosting project ID was removed. It was written as features landed, so some passages describe an earlier state. The code is the authority.
 
 - SMS now has a real adapter, Infobip, used when its three variables are set. The passage calling SMS a sandbox channel predates it.
 - References to `docs/` point to local planning files that are not in this repository.
@@ -29,7 +29,7 @@ Everything else -- the domain model, the API, the delivery/subscription engine, 
 ## Deployment
 
 All four services (`api`, `worker`, `console`, `citizen`) run on Railway,
-project `82278915-ac8b-4646-8826-358dd65b7d4f`, `production` environment.
+project `<id>`, `production` environment.
 `.github/workflows/ci.yml`'s `deploy` job redeploys all four automatically on
 every push to `main` (i.e. every merged PR), after the `rust`/`console`/
 `citizen` test jobs pass -- it never runs for a pull request, only for a
